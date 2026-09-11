@@ -51,13 +51,7 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=find-me-106&layout=compact&theme=tokyonight" width="48%" />
 </p>
 
----
-
-### 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/find-me-106/find-me-106/output/github-contribution-grid-snake-dark.svg" alt="Snake Game" />
-</p>
+-
 
 ---
 
